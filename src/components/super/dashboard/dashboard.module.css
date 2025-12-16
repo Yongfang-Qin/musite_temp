@@ -1,0 +1,104 @@
+.dashboard {
+  padding: 1rem 0;
+}
+
+.content {
+  margin-top: 1rem;
+  font-size: 14px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+}
+
+.title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 1.25rem 1.5rem;
+  position: relative;
+  max-width: 520px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.03);
+}
+
+.card {
+  margin: 0 auto;
+  text-align: center;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.row {
+  justify-content: center;
+}
+
+.metricValue {
+  font-size: 2rem;
+  margin: 0;
+  color: #222;
+}
+
+.metricValue {
+  text-align: center;
+  line-height: 1;
+}
+
+.metricLabel {
+  margin: 0;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.note {
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+  color: #888;
+}
+
+.loading {
+  color: #555;
+}
+
+.error {
+  color: #b00020;
+}
+
+/* place small action links in the top-right of cards */
+.linkAbsolute {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  font-size: 12px;
+  color: #2a7ae2;
+  text-decoration: none;
+}
+.linkAbsolute:hover {
+  text-decoration: underline;
+}
+
+/* wider card variant for larger widgets */
+.cardWide {
+  max-width: 1800px;
+  width: 95%;
+  margin-left: auto;
+  margin-right: auto;
+}
